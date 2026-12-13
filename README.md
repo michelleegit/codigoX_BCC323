@@ -183,6 +183,20 @@ Se o site abrir por outro endereço (domínio próprio), acrescente esse endere�
 Regras de negócio ficam sempre em `services.py`; as views só chamam os services.
 Comentários no código ficam em letras minúsculas e sem acento.
 
+## Equipe
+
+Projeto desenvolvido em equipe por 6 estudantes de Ciência da Computação da UFOP, na disciplina Programação Web (BCC323), para a ONG Código X.
+
+**Integrantes:** Michelle de Oliveira Pinheiro, Otávio Alves, Beatriz Aparecida, Ana Clara Esperança, Ana Paula Tadim, Heitor Ramos.
+
+O repositório original está em [otavio-alv/codigoX_BCC323](https://github.com/otavio-alv/codigoX_BCC323).
+
+### Minha contribuição
+
+- Regras de pontuação e medalhas da trilha (Exploradora, Conectada, Mestre dos atalhos, Criadora de telas e Inventora)
+- Resolução do conflito entre migrations da trilha
+- Deploy da plataforma no Render
+
 ## Como contribuir
 
 - Branch a partir de `develop`: `<tipo>/<issue>-<descricao>`, por exemplo
